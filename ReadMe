@@ -1,0 +1,91 @@
+File Manager - Command Line Tool
+
+A command-line file management tool written in C++ that provides file and directory operations.
+
+Features
+
+Core Operations
+- **ls** - List files and directories with detailed information (size, modified date, type)
+- **cd** - Change directory with support for relative paths, absolute paths, parent (..), and home (~)
+- **pwd** - Print current working directory
+- **mkdir** - Create new directories
+- **rmdir** - Remove empty directories
+- **touch** - Create new files or update timestamps
+- **rm** - Remove files
+- **cp** - Copy files and directories (recursive)
+- **mv** - Move or rename files and directories
+
+Advanced Features
+- **cat** - Display file contents
+- **find** - Search for files by name recursively
+- **size** - Show size of files or directories (human-readable format)
+- **tree** - Display directory structure in tree format with configurable depth
+- **help** - Show all available commands
+
+Archive Operations
+
+- **zip** - Create ZIP archives from files and directories
+- **unzip** - Extract ZIP archives to specified location
+- **tar** - Create compressed tar.gz archives
+- **untar** - Extract tar.gz archives
+
+Advanced File Search 
+
+search - Powerful search with multiple filters:
+
+- **--size** - Filter by file size (e.g., +1M, -500K)
+- **--type** - Filter by type (f=files, d=directories)
+- **--date** - Filter by modification date (e.g., +7d, -30d)
+- **--name** - Filter by name pattern with wildcards (*.txt, test?.cpp)
+
+
+
+Command History
+
+- **history** - View all previously executed commands
+- **!n** - Re-execute command number n from history
+
+
+Compilation
+
+Using Make 
+```bash
+make
+```
+
+Usage
+
+Starting the File Manager
+```bash
+./filemanager
+```
+
+
+Features Explained
+
+File Listing
+- Sorted alphabetically
+- Shows file size in human-readable format (B, KB, MB, GB, TB)
+- Displays last modified timestamp
+- Distinguishes between files and directories
+- Shows total entry count
+
+Path Handling
+- Supports absolute paths (starting with /)
+- Supports relative paths
+- Handles special paths like `..` (parent) and `~` (home)
+- Automatically resolves canonical paths
+
+Recursive Operations
+- Copy entire directory trees with `cp`
+- Find files recursively with `find`
+- Calculate total size of directories with `size`
+- Display directory structure with `tree`
+
+Command Parsing
+
+- Supports quoted arguments for paths with spaces: `cp "my file.txt" "new file.txt"`
+- Handles multiple arguments
+- Case-sensitive command names
+
+
